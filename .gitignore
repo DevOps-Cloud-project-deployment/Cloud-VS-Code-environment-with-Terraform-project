@@ -1,0 +1,100 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfstate.lock.info
+.terraform.lock.hcl
+.terraform/
+
+# Sensitive files
+*.pem
+*.key
+*.pem.backup
+*.ppk
+id_rsa
+id_rsa.pub
+*.p12
+*.pfx
+
+# Local configuration
+*.tfvars
+*.tfvars.json
+terraform.tfvars
+terraform.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files
+*.plan
+terraform.plan
+*.out
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.classpath
+.settings/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Binary files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# AWS CLI config
+.aws/
+
+# SSH directory
+.ssh/
+
+# Your project specific
+dev-key.pem
+terraform.tfstate
+terraform.tfstate.backup
